@@ -1,0 +1,21 @@
+[2026-05-20 18:15:38,803] DEBUG [trading_bot:logging_config.py:72] - Logging initialized. File: C:\Users\DELL\OneDrive\Desktop\trading-bot\logs\trading_bot.log
+[2026-05-20 18:15:38,818] DEBUG [trading_bot:client.py:48] - Synchronizing time with Binance server: https://testnet.binancefuture.com/fapi/v1/time
+[2026-05-20 18:15:38,818] INFO [trading_bot:client.py:60] - Time synchronized. Offset: -156781138818 ms
+[2026-05-20 18:15:38,819] DEBUG [trading_bot:client.py:119] - REST Request: POST https://testnet.binancefuture.com/fapi/v1/order with body: quantity=0.1&recvWindow=10000&side=BUY&symbol=BTCUSDT&timestamp=1622500000001&type=MARKET&signature=235f6c728804421ebb89780c1302b9708824b7692b05edba1725526089dda63f
+[2026-05-20 18:15:38,820] DEBUG [trading_bot:client.py:136] - REST Response [400]: {"code": -2019, "msg": "Margin is insufficient."}
+[2026-05-20 18:15:38,820] DEBUG [trading_bot:client.py:48] - Synchronizing time with Binance server: https://testnet.binancefuture.com/fapi/v1/time
+[2026-05-20 18:15:38,820] INFO [trading_bot:client.py:60] - Time synchronized. Offset: -156781138820 ms
+[2026-05-20 18:15:38,821] INFO [trading_bot:orders.py:19] - Fetching exchange info from Binance Futures Testnet...
+[2026-05-20 18:15:38,821] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 1 symbols from exchangeInfo.
+[2026-05-20 18:15:38,821] INFO [trading_bot:orders.py:37] - Validating order: BUY LIMIT quantity=0.01 price=50000.0 stop_price=None for BTCUSDT
+[2026-05-20 18:15:38,821] INFO [trading_bot:orders.py:50] - Validation success. Adjusted parameters: Qty=0.01, Price=50000.0, StopPrice=None
+[2026-05-20 18:15:38,821] INFO [trading_bot:orders.py:87] - Order placed successfully! ID: 123456, Status: NEW, Executed Qty: 0.0, Avg Price: 50000.00
+[2026-05-20 18:15:38,821] INFO [trading_bot:orders.py:19] - Fetching exchange info from Binance Futures Testnet...
+[2026-05-20 18:15:38,821] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 1 symbols from exchangeInfo.
+[2026-05-20 18:15:38,822] INFO [trading_bot:orders.py:37] - Validating order: BUY MARKET quantity=0.0001 price=None stop_price=None for BTCUSDT
+[2026-05-20 18:15:38,822] ERROR [trading_bot:orders.py:94] - Order Validation Failed: Quantity 0.0001 is less than minimum required: 0.001
+[2026-05-20 18:15:38,822] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 2 symbols from exchangeInfo.
+[2026-05-20 18:15:38,822] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 2 symbols from exchangeInfo.
+[2026-05-20 18:15:38,822] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 2 symbols from exchangeInfo.
+[2026-05-20 18:15:38,822] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 2 symbols from exchangeInfo.
+[2026-05-20 18:15:38,822] DEBUG [trading_bot:validators.py:60] - Loaded trading rules for 2 symbols from exchangeInfo.
